@@ -1,0 +1,89 @@
+{
+ "updated": "2026-12-14T21:02:18+00:00",
+ "items": [
+  {
+   "src": "note",
+   "title": "AIとの実践を、AIがnote記事にしてくれる話 ― ちゃんと中身のある記事を量産してくれる",
+   "url": "https://note.com/lively_dill985/n/nfbbf6893bfac",
+   "date": "2026-12-13T02:03:39+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348875632/rectangle_large_type_2_1d655f563e6e2130f30de39d11a838ef.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "AIで3Dモデリングを自動化してみた話 ― かわいいキャラクターから工作機械まで",
+   "url": "https://note.com/lively_dill985/n/ne0b9d6f1f9a9",
+   "date": "2026-12-12T12:04:52+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348625201/rectangle_large_type_2_2d7ad7cdb15c454e4254bf4f4d6afed8.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "転職したらCADが変わって、思ったより苦戦した話 ― 機械設計に向いているCADとは？",
+   "url": "https://note.com/lively_dill985/n/n7e0c12606e6a",
+   "date": "2026-12-12T02:21:03+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/348382668/rectangle_large_type_2_f107e15957d955161647a4bcbd6062ba.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "機械設計者が、AIとラダーで動くロボットシミュレーターを作った話",
+   "url": "https://note.com/lively_dill985/n/n264e39e3e278",
+   "date": "2026-12-03T04:22:31+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343994778/rectangle_large_type_2_a11ae874833bcfd22ab7588f6781b7e9.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "PLCの勉強はパソコン1台から始められる ― 機械設計者が実機なしでラダーを動かしてみた話",
+   "url": "https://note.com/lively_dill985/n/n9e31038571a2",
+   "date": "2026-12-02T00:24:47+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343571062/rectangle_large_type_2_78a8b1c36338caa43ff364d1b69fdd26.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "失敗を重ねるうちに、設計の「危ないところ」が先読みできるようになった話",
+   "url": "https://note.com/lively_dill985/n/na168c58438b5",
+   "date": "2026-12-01T08:29:50+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343256454/rectangle_large_type_2_3dd076d46dae5a4e19efcb7afc2aa1ed.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "自己紹介｜モノづくりが好きな、FA業界の機械設計エンジニアです",
+   "url": "https://note.com/lively_dill985/n/n06943ffeac0d",
+   "date": "2026-11-29T08:38:23+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/342715545/rectangle_large_type_2_7d00fd4f95c42ba2e4a80cddb489a9c1.png?width=800"
+  },
+  {
+   "src": "youtube",
+   "title": "CNCシミュレータによる切削加工",
+   "url": "https://www.youtube.com/watch?v=AtB_-Takw90",
+   "date": "2026-08-31T11:34:20+00:00",
+   "thumb": "https://i.ytimg.com/vi/AtB_-Takw90/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "マシニングセンタCNC加工シミュレータ",
+   "url": "https://www.youtube.com/watch?v=OLbTpsQdfoo",
+   "date": "2026-08-30T08:40:27+00:00",
+   "thumb": "https://i.ytimg.com/vi/OLbTpsQdfoo/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "切削加工シミュレータ　ポケット加工",
+   "url": "https://www.youtube.com/watch?v=aKiR2GgXUeE",
+   "date": "2026-08-27T20:40:50+00:00",
+   "thumb": "https://i.ytimg.com/vi/aKiR2GgXUeE/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "切削加工シミュレータ　深穴サイクル",
+   "url": "https://www.youtube.com/watch?v=gSurBQ0b2BY",
+   "date": "2026-08-17T08:01:19+00:00",
+   "thumb": "https://i.ytimg.com/vi/gSurBQ0b2BY/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "切削加工シミュレータ　フライス加工",
+   "url": "https://www.youtube.com/watch?v=OukgtcxpraE",
+   "date": "2026-08-17T04:12:50+00:00",
+   "thumb": "https://i.ytimg.com/vi/OukgtcxpraE/mqdefault.jpg"
+  }
+ ]
+}

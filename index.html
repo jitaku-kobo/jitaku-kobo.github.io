@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自宅工房 ｜ FAエンジニアの、家のモノづくり</title>
+<meta name="description" content="FA業界の機械設計エンジニア「自宅工房」の拠点。ブラウザで動くシミュレーター、設計の便利アプリ、note の記事、動画をまとめています。">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="自宅工房 ｜ FAエンジニアの、家のモノづくり">
+<meta property="og:description" content="ブラウザで動くシミュレーター、設計の便利アプリ、note の記事、動画をまとめています。">
+<meta property="og:url" content="https://jitaku-kobo.github.io/">
+<meta property="og:image" content="https://jitaku-kobo.github.io/img/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@zitakukobo">
+<style>
+:root{--bg:#181614;--panel:#221f1c;--line:#3a352f;--text:#f4efe6;--sub:#b9b1a5;--accent:#f5c518;--note:#41c9b4;--x:#e7e7e7;--yt:#ff4e45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(24,22,20,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:16px;height:56px}
+.logo{font-weight:800;text-decoration:none;font-size:18px;display:flex;align-items:center;gap:8px}
+.logo img{width:28px;height:28px;border-radius:7px}
+nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+nav a{text-decoration:none;color:var(--sub)}
+nav a:hover{color:var(--accent)}
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 0%,rgba(245,197,24,.10),transparent 60%)}
+.hero h1{margin:0;font-size:clamp(40px,8vw,72px);line-height:1.1;letter-spacing:.04em;border-left:8px solid var(--accent);padding-left:18px}
+.hero .catch{color:var(--accent);font-weight:700;font-size:clamp(17px,2.6vw,22px);margin:14px 0 18px 26px}
+.hero p.lead{color:var(--sub);max-width:640px;margin:0 0 28px 26px}
+.sns{display:flex;flex-wrap:wrap;gap:12px;margin-left:26px}
+.sns a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);text-decoration:none;font-weight:700;font-size:15px;transition:.15s}
+.sns a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.sns svg{width:18px;height:18px}
+.sns .x svg{fill:var(--x)} .sns .note svg{fill:var(--note)} .sns .yt svg{fill:var(--yt)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 6px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:6px;height:24px;background:var(--accent);border-radius:2px}
+.desc{color:var(--sub);margin:0 0 24px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .thumb{aspect-ratio:16/10;background:#000 center/cover no-repeat}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .tag{font-size:12px;color:var(--accent);font-weight:700}
+.card h3{font-size:16px;margin:0;line-height:1.45}
+.card p{margin:0;color:var(--sub);font-size:13px}
+.card .meta{margin-top:auto;padding-top:6px;font-size:12px;color:var(--sub)}
+.src-note .thumb{aspect-ratio:1.91/1} .src-note .tag{color:var(--note)} .src-youtube .tag{color:var(--yt)}
+.more{margin:16px 0 8px;font-size:14px}
+h3.sub{font-size:17px;margin:28px 0 14px;color:var(--text)}
+.src-youtube .thumb{aspect-ratio:16/9}
+.more a{color:var(--accent)}
+.about{display:grid;grid-template-columns:1fr;gap:10px;max-width:720px}
+.about ul{margin:6px 0 0;padding-left:1.2em;color:var(--sub)}
+footer{padding:36px 0 48px;color:var(--sub);font-size:13px;text-align:center}
+footer .share{display:inline-block;margin-bottom:12px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--text)}
+.empty{color:var(--sub);font-size:14px}
+@media (max-width:600px){nav{gap:12px;font-size:13px} .hero{padding:48px 0 40px} .hero .catch,.hero p.lead,.sns{margin-left:0} .grid{grid-template-columns:1fr 1fr;gap:12px} .card h3{font-size:14px} .card p{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><img src="img/icon.png" alt="">自宅工房</a>
+  <nav><a href="#works">作品</a><a href="#latest">新着</a><a href="#about">自己紹介</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>自宅工房</h1>
+  <div class="catch">FAエンジニアの、家のモノづくり</div>
+  <p class="lead">FA業界で働く機械設計エンジニアです。家では PLC や 3D プリンタ、AI を使って、装置のシミュレーターや設計の便利アプリを作っています。ここは、作ったものと発信をまとめた拠点です。</p>
+  <div class="sns">
+    <a class="x" href="https://x.com/zitakukobo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>X</a>
+    <a class="note" href="https://note.com/lively_dill985" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 3h12.5A5.5 5.5 0 0 1 21 8.5V21h-4.5V9.2c0-1-.8-1.7-1.7-1.7H7.5V21H3V3z"/></svg>note</a>
+    <a class="yt" id="ytLink" href="https://www.youtube.com/@Mechanical-DIY65" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>YouTube</a>
+  </div>
+</div></div>
+
+<main class="wrap">
+<section id="works">
+  <h2>作品</h2>
+  <p class="desc">ブラウザで開くだけで動きます。インストール不要、スマホでも使えます。</p>
+  <div class="grid">
+    <a class="card" href="https://jitaku-kobo.github.io/mc-sim/" target="_blank" rel="noopener">
+      <div class="thumb" style="background-image:url(img/mc-sim.jpg)"></div>
+      <div class="body"><span class="tag">シミュレーター</span><h3>マシニングセンタ シミュレータ</h3><p>FANUC 系の G コードで動く立形 MC。ATC・工具補正・切削の様子を 3D で確認できます。</p></div>
+    </a>
+    <a class="card" href="https://jitaku-kobo.github.io/lathe-asmr/" target="_blank" rel="noopener">
+      <div class="thumb" style="background-image:url(img/lathe-asmr.jpg)"></div>
+      <div class="body"><span class="tag">シミュレーター</span><h3>旋盤ASMR</h3><p>指でなぞって丸棒を削る旋盤シミュレーター。切りくずと切削音つき。</p></div>
+    </a>
+    <a class="card" href="https://jitaku-kobo.github.io/design-calc/" target="_blank" rel="noopener">
+      <div class="thumb" style="background-image:url(img/design-calc.jpg)"></div>
+      <div class="body"><span class="tag">便利アプリ</span><h3>設計計算ポケット</h3><p>ボルト・はめあい・軸受寿命・エアシリンダなど、機械設計でよく使う計算と早見表。</p></div>
+    </a>
+    <a class="card" href="https://jitaku-kobo.github.io/fa-weekly/" target="_blank" rel="noopener">
+      <div class="thumb" style="background-image:url(img/fa-weekly.jpg)"></div>
+      <div class="body"><span class="tag">便利アプリ</span><h3>FA週報</h3><p>工作機械・ロボット・FA 業界のニュースを毎週月曜にまとめるアプリ。</p></div>
+    </a>
+  </div>
+</section>
+
+<section id="latest">
+  <h2>新着の発信</h2>
+  <p class="desc">note と YouTube の新しいものを、毎日自動で集めています。</p>
+  <h3 class="sub">note の記事</h3>
+  <div class="grid" id="feed-note"><p class="empty">読み込み中…</p></div>
+  <p class="more"><a href="https://note.com/lively_dill985" target="_blank" rel="noopener">note で記事をすべて見る →</a></p>
+  <h3 class="sub">YouTube の動画</h3>
+  <div class="grid" id="feed-youtube"><p class="empty">読み込み中…</p></div>
+  <p class="more"><a href="https://www.youtube.com/@Mechanical-DIY65" target="_blank" rel="noopener">YouTube チャンネルを見る →</a>　／　日々の進み具合は <a href="https://x.com/zitakukobo" target="_blank" rel="noopener">X</a> で発信しています。</p>
+</section>
+
+<section id="about">
+  <h2>自己紹介</h2>
+  <div class="about">
+    <p style="margin:0">FA 業界の機械設計エンジニアです。工作機械や、産業用ロボットを使った自動化設備の設計に 10 年ほど携わってきました。本業は機械設計ですが、PLC（ラダー）やロボットのティーチングにも手を広げています。</p>
+    <p style="margin:0">家では、こんなことをしています。</p>
+    <ul>
+      <li>PLC・タッチパネルで動く 1 軸位置決め装置の自作</li>
+      <li>3D プリンタ・卓上 CNC でのモノづくり</li>
+      <li>AI と一緒に、装置やロボットのシミュレーターを作る</li>
+    </ul>
+    <p style="margin:0">仕事やモノづくりの経験を、等身大で発信していきます。</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="share" href="https://x.com/intent/post?text=%E8%87%AA%E5%AE%85%E5%B7%A5%E6%88%BF%20%EF%BD%9C%20FA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%80%81%E5%AE%B6%E3%81%AE%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A&url=https%3A%2F%2Fjitaku-kobo.github.io%2F" target="_blank" rel="noopener">このページを X でシェア</a>
+  <div>© 自宅工房</div>
+</div></footer>
+
+<script>
+const fmt = s => { const d = new Date(s); return `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}`; };
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('data/feed.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  for (const src of ['note', 'youtube']) {
+    const el = document.getElementById('feed-' + src);
+    const items = d.items.filter(i => i.src === src).slice(0, 4);
+    el.innerHTML = items.length ? items.map(i => `
+    <a class="card src-${i.src}" href="${esc(i.url)}" target="_blank" rel="noopener">
+      <div class="thumb" style="background-image:url('${esc(i.thumb)}')"></div>
+      <div class="body"><span class="tag">${src === 'youtube' ? 'YouTube' : 'note'}</span>
+      <h3>${esc(i.title)}</h3><span class="meta">${fmt(i.date)}</span></div>
+    </a>`).join('') : '<p class="empty">まだありません。</p>';
+  }
+}).catch(() => { for (const s of ['note','youtube']) document.getElementById('feed-' + s).innerHTML = '<p class="empty">新着を読み込めませんでした。</p>'; });
+</script>
+</body>
+</html>
