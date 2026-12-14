@@ -122,6 +122,7 @@ section{padding:110px 0 90px;position:relative}
 .feature .open{margin-top:10px}
 .feature p{font-size:14px}
 .tag{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.18em;font-weight:700}
+.works .tag,#feature .tag{font-family:inherit;letter-spacing:.06em;font-size:12px}
 .card h3{font-size:16px;margin:0;line-height:1.5;font-weight:700}
 .feature h3{font-size:30px;font-weight:900;line-height:1.3}
 .card p{margin:0;color:var(--sub);font-size:13px}
@@ -138,6 +139,28 @@ section{padding:110px 0 90px;position:relative}
 .sub-h a{margin-left:auto;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--sub);text-decoration:none;font-weight:400}
 .sub-h a:hover{color:var(--accent)}
 .empty{color:var(--sub);font-size:14px}
+
+
+/* ---------- works（カテゴリ） ---------- */
+#feature .card{margin-bottom:34px}
+.feature .catch-l{font-size:15px;font-weight:700;color:var(--text);margin:0}
+.points{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.points li{font-size:13px;color:#d8d0c3;padding-left:18px;position:relative}
+.points li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;background:var(--accent);transform:rotate(45deg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chips span{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;border:1px solid var(--line);color:var(--sub);padding:2px 8px;border-radius:2px}
+.card .catch-s{font-size:13px;font-weight:700;color:#e8e0d3;margin:0}
+.card .d{font-size:13px;color:var(--sub);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.tab{font:inherit;font-size:14px;font-weight:700;color:#d8d0c3;background:var(--panel);border:1px solid var(--line);padding:8px 16px;border-radius:999px;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:8px}
+.tab small{font-family:var(--mono);font-size:11px;color:var(--sub);font-weight:400}
+.tab:hover{border-color:var(--accent)}
+.tab[aria-selected=true]{background:var(--accent);color:#111;border-color:var(--accent)}
+.tab[aria-selected=true] small{color:#111}
+.more-wrap{text-align:center;margin-top:26px}
+.more-btn{font:inherit;font-weight:700;letter-spacing:.04em;font-size:13px;color:var(--text);background:transparent;border:1px solid var(--accent);padding:12px 28px;cursor:pointer;border-radius:2px;transition:.2s}
+.more-btn:hover{background:var(--accent);color:#111}
+.works .card .new{position:absolute;top:10px;left:10px;z-index:2;background:var(--accent);color:#111;font-family:var(--mono);font-weight:700;font-size:10px;letter-spacing:.12em;padding:2px 8px;border-radius:2px}
 
 /* ---------- about ---------- */
 #about{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
@@ -186,7 +209,12 @@ footer .sns{justify-content:center;margin:26px 0 30px}
   section{padding:80px 0 64px}
   .num{font-size:44px}
   .grid{gap:12px}
-  .card h3{font-size:14px} .feature h3{font-size:19px} .card p{display:none} .feature p{display:block}
+  .card h3{font-size:14px} .feature h3{font-size:19px} #latest .card p{display:none}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;margin-right:-18px;padding-right:18px;scrollbar-width:none}
+  .tab{flex:none;font-size:13px;padding:7px 14px}
+  .works .card:not(.feature) .thumb{width:38%}
+  .works .card .d{-webkit-line-clamp:2;font-size:12px}
+  .works .chips,.works .catch-s{display:none}
   .works{grid-template-columns:1fr}
   .works .card:not(.feature){flex-direction:row}
   .works .card:not(.feature) .thumb{width:44%;flex:none;aspect-ratio:4/3}
@@ -237,25 +265,10 @@ footer .sns{justify-content:center;margin:26px 0 30px}
 <section id="works"><div class="wrap">
   <div class="sec-head rv"><span class="num">01</span><div class="t"><small>WORKS</small><h2>作品</h2></div></div>
   <p class="desc rv">ブラウザで開くだけで動きます。インストール不要、スマホでも使えます。</p>
-  <div class="grid works">
-    <a class="card feature rv" href="https://jitaku-kobo.github.io/mc-sim/" target="_blank" rel="noopener">
-      <span class="badge">FEATURED</span>
-      <div class="thumb"><img src="img/mc-sim.jpg" alt="マシニングセンタ シミュレータの画面"></div>
-      <div class="body"><span class="tag">SIMULATOR</span><h3>マシニングセンタ シミュレータ</h3><p>FANUC 系の G コードで動く立形 MC。ATC・工具補正・切削の様子を 3D で確認できます。</p><span class="open">OPEN →</span></div>
-    </a>
-    <a class="card rv" href="https://jitaku-kobo.github.io/lathe-asmr/" target="_blank" rel="noopener">
-      <div class="thumb"><img src="img/lathe-asmr.jpg" alt="旋盤ASMRの画面" loading="lazy"></div>
-      <div class="body"><span class="tag">SIMULATOR</span><h3>旋盤ASMR</h3><p>指でなぞって丸棒を削る旋盤シミュレーター。切りくずと切削音つき。</p><span class="open">OPEN →</span></div>
-    </a>
-    <a class="card rv" href="https://jitaku-kobo.github.io/design-calc/" target="_blank" rel="noopener">
-      <div class="thumb"><img src="img/design-calc.jpg" alt="設計計算ポケットの画面" loading="lazy"></div>
-      <div class="body"><span class="tag">TOOL</span><h3>設計計算ポケット</h3><p>ボルト・はめあい・軸受寿命など、機械設計でよく使う計算と早見表。</p><span class="open">OPEN →</span></div>
-    </a>
-    <a class="card rv" href="https://jitaku-kobo.github.io/fa-weekly/" target="_blank" rel="noopener">
-      <div class="thumb"><img src="img/fa-weekly.jpg" alt="FA週報の画面" loading="lazy"></div>
-      <div class="body"><span class="tag">TOOL</span><h3>FA週報</h3><p>工作機械・ロボット・FA 業界のニュースを毎週月曜にまとめるアプリ。</p><span class="open">OPEN →</span></div>
-    </a>
-  </div>
+  <div id="feature"></div>
+  <div class="tabs rv" id="tabs" role="tablist"></div>
+  <div class="grid works" id="works-grid"><p class="empty">読み込み中…</p></div>
+  <div class="more-wrap"><button class="more-btn" id="more" hidden></button></div>
 </div></section>
 
 <div class="wrap"><div class="rule"></div></div>
@@ -316,6 +329,50 @@ addEventListener('mousemove', e => {
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold:.12});
 const watch = root => root.querySelectorAll('.rv:not(.on)').forEach(el => io.observe(el));
 watch(document);
+
+
+// 作品（data/works.json から。カテゴリのタブと「もっと見る」）
+const PAGE = 6;
+fetch('data/works.json?v=' + Date.now()).then(r => r.json()).then(W => {
+  const cats = W.categories, all = W.works;
+  const feat = all.find(w => w.featured);
+  const isNew = w => (Date.now() - new Date(w.date)) / 864e5 < 30;
+  const chips = w => (w.chips || []).length ? `<div class="chips">${w.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>` : '';
+  if (feat) {
+    const f = document.getElementById('feature');
+    f.innerHTML = `<div class="grid works"><a class="card feature rv" href="${esc(feat.url)}" target="_blank" rel="noopener">
+      <span class="badge">FEATURED</span>
+      <div class="thumb"><img src="${esc(feat.img)}" alt="${esc(feat.title)}の画面"></div>
+      <div class="body"><span class="tag">${esc(cats[feat.cat] || '')}</span><h3>${esc(feat.title)}</h3>
+      <p class="catch-l">${esc(feat.catch)}</p><p>${esc(feat.desc)}</p>
+      <ul class="points">${(feat.points || []).map(p => `<li>${esc(p)}</li>`).join('')}</ul>${chips(feat)}
+      <span class="open">OPEN →</span></div></a></div>`;
+    watch(f);
+  }
+  const list = all.filter(w => w !== feat);
+  const tabs = document.getElementById('tabs'), grid = document.getElementById('works-grid'), more = document.getElementById('more');
+  const used = Object.keys(cats).filter(k => all.some(w => w.cat === k));
+  let cur = 'all', open = false;
+  const pool = () => cur === 'all' ? list : all.filter(w => w.cat === cur);
+  const render = () => {
+    tabs.innerHTML = [['all', 'すべて', all.length], ...used.map(k => [k, cats[k], all.filter(w => w.cat === k).length])]
+      .map(([k, l, n]) => `<button class="tab" role="tab" data-k="${k}" aria-selected="${k === cur}">${esc(l)}<small>${n}</small></button>`).join('');
+    const items = pool(), shown = open ? items : items.slice(0, PAGE);
+    grid.innerHTML = shown.map((w, i) => `
+      <a class="card rv" style="transition-delay:${(i % PAGE) * .06}s" href="${esc(w.url)}" target="_blank" rel="noopener">
+        ${isNew(w) ? '<span class="new">NEW</span>' : ''}
+        <div class="thumb"><img src="${esc(w.img)}" alt="${esc(w.title)}の画面" loading="lazy"></div>
+        <div class="body"><span class="tag">${esc(cats[w.cat] || '')}</span><h3>${esc(w.title)}</h3>
+        <p class="catch-s">${esc(w.catch)}</p><p class="d">${esc(w.desc)}</p>${chips(w)}<span class="open">OPEN →</span></div>
+      </a>`).join('') || '<p class="empty">まだありません。</p>';
+    more.hidden = items.length <= PAGE;
+    more.textContent = open ? '閉じる' : `もっと見る（あと ${items.length - PAGE} 件）`;
+    watch(grid);
+  };
+  tabs.addEventListener('click', e => { const b = e.target.closest('.tab'); if (!b) return; cur = b.dataset.k; open = false; render(); });
+  more.addEventListener('click', () => { open = !open; render(); if (!open) document.getElementById('works').scrollIntoView(); });
+  render();
+}).catch(() => { document.getElementById('works-grid').innerHTML = '<p class="empty">作品を読み込めませんでした。</p>'; });
 
 // 新着（GitHub Actions が毎日 data/feed.json を更新）
 const fmt = s => { const d = new Date(s); return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`; };
