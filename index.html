@@ -11,7 +11,7 @@
 <meta property="og:title" content="自宅工房 ｜ FAエンジニアの、家のモノづくり">
 <meta property="og:description" content="ブラウザで動くシミュレーター、設計の便利アプリ、note の記事、動画をまとめています。">
 <meta property="og:url" content="https://jitaku-kobo.github.io/">
-<meta property="og:image" content="https://jitaku-kobo.github.io/img/ogp.png">
+<meta property="og:image" content="https://jitaku-kobo.github.io/img/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@zitakukobo">
 <style>
@@ -24,11 +24,12 @@ a{color:inherit}
 header.top{position:sticky;top:0;z-index:10;background:rgba(24,22,20,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:16px;height:56px}
 .logo{font-weight:800;text-decoration:none;font-size:18px;display:flex;align-items:center;gap:8px}
-.logo img{width:28px;height:28px;border-radius:7px}
+.logo img{width:32px;height:32px;border-radius:50%;border:2px solid var(--accent)}
 nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
 nav a{text-decoration:none;color:var(--sub)}
 nav a:hover{color:var(--accent)}
-.hero{padding:72px 0 56px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 0%,rgba(245,197,24,.10),transparent 60%)}
+.hero{padding:96px 0 72px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(18,16,14,.92) 0%,rgba(18,16,14,.75) 45%,rgba(18,16,14,.25) 100%),url(img/workshop-wide.jpg) center/cover no-repeat}
+.hero p.lead{color:#e4ddd2 !important}
 .hero h1{margin:0;font-size:clamp(40px,8vw,72px);line-height:1.1;letter-spacing:.04em;border-left:8px solid var(--accent);padding-left:18px}
 .hero .catch{color:var(--accent);font-weight:700;font-size:clamp(17px,2.6vw,22px);margin:14px 0 18px 26px}
 .hero p.lead{color:var(--sub);max-width:640px;margin:0 0 28px 26px}
@@ -55,12 +56,19 @@ h2::before{content:"";width:6px;height:24px;background:var(--accent);border-radi
 h3.sub{font-size:17px;margin:28px 0 14px;color:var(--text)}
 .src-youtube .thumb{aspect-ratio:16/9}
 .more a{color:var(--accent)}
-.about{display:grid;grid-template-columns:1fr;gap:10px;max-width:720px}
+.about-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.about{display:grid;grid-template-columns:1fr;gap:10px}
+.avatar{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.avatar img{width:72px;height:72px;border-radius:50%;border:3px solid var(--accent)}
+.avatar b{font-size:20px}.avatar span{display:block;color:var(--sub);font-size:13px}
+.about-photo{width:100%;border-radius:12px;border:1px solid var(--line)}
+.credit{font-size:12px;margin-top:6px;opacity:.8}
+@media (max-width:760px){.about-wrap{grid-template-columns:1fr}}
 .about ul{margin:6px 0 0;padding-left:1.2em;color:var(--sub)}
 footer{padding:36px 0 48px;color:var(--sub);font-size:13px;text-align:center}
 footer .share{display:inline-block;margin-bottom:12px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--text)}
 .empty{color:var(--sub);font-size:14px}
-@media (max-width:600px){nav{gap:12px;font-size:13px} .hero{padding:48px 0 40px} .hero .catch,.hero p.lead,.sns{margin-left:0} .grid{grid-template-columns:1fr 1fr;gap:12px} .card h3{font-size:14px} .card p{display:none}}
+@media (max-width:600px){nav{gap:12px;font-size:13px} .hero{padding:56px 0 44px;background:linear-gradient(rgba(18,16,14,.78),rgba(18,16,14,.86)),url(img/workshop-wide.jpg) 70% center/cover no-repeat} .hero .catch,.hero p.lead,.sns{margin-left:0} .grid{grid-template-columns:1fr 1fr;gap:12px} .card h3{font-size:14px} .card p{display:none}}
 </style>
 </head>
 <body>
@@ -117,7 +125,9 @@ footer .share{display:inline-block;margin-bottom:12px;padding:8px 16px;border:1p
 
 <section id="about">
   <h2>自己紹介</h2>
+  <div class="about-wrap">
   <div class="about">
+    <div class="avatar"><img src="img/robot.jpg" alt="自宅工房のアイコン"><div><b>自宅工房</b><span>FAエンジニア ／ メカ×電気×制御</span></div></div>
     <p style="margin:0">FA 業界の機械設計エンジニアです。工作機械や、産業用ロボットを使った自動化設備の設計に 10 年ほど携わってきました。本業は機械設計ですが、PLC（ラダー）やロボットのティーチングにも手を広げています。</p>
     <p style="margin:0">家では、こんなことをしています。</p>
     <ul>
@@ -127,12 +137,15 @@ footer .share{display:inline-block;margin-bottom:12px;padding:8px 16px;border:1p
     </ul>
     <p style="margin:0">仕事やモノづくりの経験を、等身大で発信していきます。</p>
   </div>
+  <img class="about-photo" src="img/workshop.jpg" alt="工房のイメージ" loading="lazy">
+  </div>
 </section>
 </main>
 
 <footer><div class="wrap">
   <a class="share" href="https://x.com/intent/post?text=%E8%87%AA%E5%AE%85%E5%B7%A5%E6%88%BF%20%EF%BD%9C%20FA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%80%81%E5%AE%B6%E3%81%AE%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A&url=https%3A%2F%2Fjitaku-kobo.github.io%2F" target="_blank" rel="noopener">このページを X でシェア</a>
   <div>© 自宅工房</div>
+  <div class="credit">ロボットのイラスト：<a href="https://www.freepik.com/" target="_blank" rel="noopener">Freepik</a>　／　工房の画像はイメージです</div>
 </div></footer>
 
 <script>
