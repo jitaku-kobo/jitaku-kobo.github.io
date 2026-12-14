@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T21:02:18+00:00",
+ "updated": "2026-12-14T22:19:24+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "AIが作ったマシニングセンタ シミュレータ｜ブラウザで加工まで動く【FANUC風操作盤】",
+   "url": "https://www.youtube.com/watch?v=Gw8uj8a4pOo",
+   "date": "2026-12-14T22:04:10+00:00",
+   "thumb": "https://i.ytimg.com/vi/Gw8uj8a4pOo/mqdefault.jpg"
+  },
   {
    "src": "note",
    "title": "AIとの実践を、AIがnote記事にしてくれる話 ― ちゃんと中身のある記事を量産してくれる",
@@ -77,13 +84,6 @@
    "url": "https://www.youtube.com/watch?v=gSurBQ0b2BY",
    "date": "2026-08-17T08:01:19+00:00",
    "thumb": "https://i.ytimg.com/vi/gSurBQ0b2BY/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "切削加工シミュレータ　フライス加工",
-   "url": "https://www.youtube.com/watch?v=OukgtcxpraE",
-   "date": "2026-08-17T04:12:50+00:00",
-   "thumb": "https://i.ytimg.com/vi/OukgtcxpraE/mqdefault.jpg"
   }
  ]
 }
