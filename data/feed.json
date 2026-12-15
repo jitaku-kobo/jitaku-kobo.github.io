@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T22:19:24+00:00",
+ "updated": "2026-12-15T22:26:04+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "AIと作った加工ライン シミュレーター｜GX Works3と連動、ロボット3台＋マシニングセンタ",
+   "url": "https://www.youtube.com/watch?v=SOS0avvhs_E",
+   "date": "2026-12-15T12:22:55+00:00",
+   "thumb": "https://i.ytimg.com/vi/SOS0avvhs_E/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "AIが作ったマシニングセンタ シミュレータ｜ブラウザで加工まで動く【FANUC風操作盤】",
@@ -77,13 +84,6 @@
    "url": "https://www.youtube.com/watch?v=aKiR2GgXUeE",
    "date": "2026-08-27T20:40:50+00:00",
    "thumb": "https://i.ytimg.com/vi/aKiR2GgXUeE/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "切削加工シミュレータ　深穴サイクル",
-   "url": "https://www.youtube.com/watch?v=gSurBQ0b2BY",
-   "date": "2026-08-17T08:01:19+00:00",
-   "thumb": "https://i.ytimg.com/vi/gSurBQ0b2BY/mqdefault.jpg"
   }
  ]
 }
