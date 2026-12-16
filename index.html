@@ -144,6 +144,16 @@ section{padding:110px 0 90px;position:relative}
 .sub-h a{margin-left:auto;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--sub);text-decoration:none;font-weight:400}
 .sub-h a:hover{color:var(--accent)}
 .empty{color:var(--sub);font-size:14px}
+.xcard{display:flex;align-items:center;gap:18px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--text);transition:border-color .25s,transform .25s}
+.xcard:hover{border-color:rgba(245,197,24,.6);transform:translateY(-3px)}
+.xcard .xi{flex:none;position:relative;width:60px;height:60px}
+.xcard .xi img{width:100%;height:100%;border-radius:50%;display:block;border:3px solid var(--accent);box-sizing:border-box}
+.xcard .xi .xb{position:absolute;right:-4px;bottom:-4px;width:24px;height:24px;border-radius:50%;background:#000;border:2px solid var(--panel);display:grid;place-items:center}
+.xcard .xi .xb svg{width:12px;height:12px;fill:#fff}
+.xcard .xt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.xcard .xt b{font-size:16px} .xcard .xt small{font-family:var(--mono);color:var(--sub);font-size:12px} .xcard .xt span{font-size:13px;color:#d8d0c3;margin-top:4px}
+.xcard .xf{margin-left:auto;flex:none;display:inline-flex;gap:12px;align-items:center;font-weight:700;font-size:13px;color:#111;background:var(--accent);padding:9px 16px;border-radius:2px}
+@media (max-width:600px){.xcard{flex-wrap:wrap}.xcard .xf{margin-left:0;flex:1 1 100%;justify-content:space-between}}
 
 
 /* ---------- works（カテゴリ） ---------- */
@@ -307,11 +317,17 @@ footer .sns{justify-content:center;margin:26px 0 30px}
 
 <section id="latest"><div class="wrap">
   <div class="sec-head rv"><span class="num">02</span><div class="t"><small>LATEST</small><h2>新着の発信</h2></div></div>
-  <p class="desc rv">note と YouTube の新しいものを、毎日自動で集めています。日々の進み具合は <a href="https://x.com/zitakukobo" target="_blank" rel="noopener" style="color:var(--accent)">X</a> で発信しています。</p>
+  <p class="desc rv">note と YouTube で情報発信しています！<br>X でも日々の取り組みや思ったことを<span style="white-space:nowrap">投稿しています。</span></p>
   <div class="sub-h rv"><span class="dot" style="background:var(--note)"></span>note の記事<a href="https://note.com/lively_dill985" target="_blank" rel="noopener">VIEW ALL →</a></div>
   <div class="grid" id="feed-note"><p class="empty">読み込み中…</p></div>
   <div class="sub-h rv"><span class="dot" style="background:var(--yt)"></span>YouTube の動画<a href="https://www.youtube.com/@Mechanical-DIY65" target="_blank" rel="noopener">CHANNEL →</a></div>
   <div class="grid" id="feed-youtube"><p class="empty">読み込み中…</p></div>
+  <div class="sub-h rv"><span class="dot" style="background:#e7e7e7"></span>X の投稿<a href="https://x.com/zitakukobo" target="_blank" rel="noopener">PROFILE →</a></div>
+  <a class="xcard rv" href="https://x.com/zitakukobo" target="_blank" rel="noopener">
+    <span class="xi"><img src="img/icon.png" alt="自宅工房のロゴ"><span class="xb"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg></span></span>
+    <span class="xt"><b>自宅工房@FAエンジニア</b><small>@zitakukobo</small><span>日々の取り組みを発信中</span></span>
+    <span class="xf">X で見る<b>→</b></span>
+  </a>
 </div></section>
 
 <section id="about"><div class="wrap">
@@ -337,7 +353,7 @@ footer .sns{justify-content:center;margin:26px 0 30px}
     <a class="btn x" href="https://x.com/zitakukobo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>X</a>
     <a class="btn note" href="https://note.com/lively_dill985" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 3h12.5A5.5 5.5 0 0 1 21 8.5V21h-4.5V9.2c0-1-.8-1.7-1.7-1.7H7.5V21H3V3z"/></svg>note</a>
     <a class="btn yt" href="https://www.youtube.com/@Mechanical-DIY65" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>YouTube</a>
-    <a class="btn" href="https://x.com/intent/post?text=%E8%87%AA%E5%AE%85%E5%B7%A5%E6%88%BF%20%EF%BD%9C%20FA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%AE%E3%80%81%E5%AE%B6%E3%81%AE%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A&url=https%3A%2F%2Fjitaku-kobo.github.io%2F" target="_blank" rel="noopener">このページをシェア</a>
+    <a class="btn" href="https://x.com/intent/post?text=%E8%87%AA%E5%AE%85%E5%B7%A5%E6%88%BF%20%EF%BD%9C%20%E3%81%A4%E3%81%8F%E3%82%8B%E3%80%81%E5%8B%95%E3%81%8B%E3%81%99%E3%80%81%E7%A2%BA%E3%81%8B%E3%82%81%E3%82%8B%E3%80%82&url=https%3A%2F%2Fjitaku-kobo.github.io%2F" target="_blank" rel="noopener">このページをシェア</a>
   </div>
   <div class="mono">© JITAKU-KOBO</div>
   <div class="credit">ロボットのイラスト：<a href="https://www.freepik.com/" target="_blank" rel="noopener">Freepik</a>　／　工房の画像はイメージです</div>
