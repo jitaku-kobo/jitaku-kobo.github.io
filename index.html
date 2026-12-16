@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>自宅工房 ｜ FAエンジニアの、家のモノづくり</title>
+<title>自宅工房 ｜ つくる、動かす、確かめる。</title>
 <meta name="description" content="FA業界の機械設計エンジニア「自宅工房」の拠点。ブラウザで動くシミュレーター、設計の便利アプリ、note の記事、動画をまとめています。">
 <meta name="theme-color" content="#0f0e0d">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="自宅工房 ｜ FAエンジニアの、家のモノづくり">
+<meta property="og:title" content="自宅工房 ｜ つくる、動かす、確かめる。">
 <meta property="og:description" content="ブラウザで動くシミュレーター、設計の便利アプリ、note の記事、動画をまとめています。">
 <meta property="og:url" content="https://jitaku-kobo.github.io/">
 <meta property="og:image" content="https://jitaku-kobo.github.io/img/ogp.jpg">
@@ -67,14 +67,19 @@ nav a:hover::after{right:0}
 .hud .st{color:#7fe07f}
 .hud .st::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#46d246;margin-right:6px;box-shadow:0 0 8px #46d246;animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.25}}
-.hero-in{position:relative;padding-top:64px}
+.hero-in{position:relative;padding-top:64px;padding-bottom:84px}
 .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.3em;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:18px}
 .eyebrow::before{content:"";width:40px;height:2px;background:var(--accent)}
 .hero h1{margin:0;font-size:clamp(56px,11vw,128px);font-weight:900;line-height:1;letter-spacing:.06em;text-shadow:0 6px 40px rgba(0,0,0,.6)}
 .hero h1 .k{display:inline-block;opacity:0;transform:translateY(30px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes up{to{opacity:1;transform:none}}
-.catch{font-size:clamp(20px,3vw,30px);font-weight:900;margin:22px 0 6px;letter-spacing:.04em}
-.catch em{font-style:normal;background:linear-gradient(transparent 62%,rgba(245,197,24,.55) 62%)}
+.catch{font-size:clamp(22px,3vw,30px);font-weight:900;margin:22px 0 14px;letter-spacing:.08em}
+.catch em{font-style:normal;border-bottom:2px solid var(--accent);padding-bottom:6px}
+.catch .tg{display:block;font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.2em;margin-bottom:8px;font-weight:700}
+.map{list-style:none;margin:-18px 0 34px;padding:2px 0 2px 14px;border-left:3px solid var(--accent);max-width:560px}
+.map li{display:flex;gap:10px;align-items:baseline;margin:5px 0;font-weight:700;color:var(--text);font-size:15px}
+.map i{font-style:normal;font-family:var(--mono);color:var(--accent);font-size:13px;min-width:124px;letter-spacing:.04em}
+.map b{color:var(--sub);font-weight:400}
 .en{font-family:var(--mono);font-size:13px;color:var(--sub);letter-spacing:.18em;margin-bottom:26px}
 .lead{color:#ddd5c8;max-width:560px;margin:0 0 34px;font-size:15px}
 .sns{display:flex;flex-wrap:wrap;gap:12px}
@@ -207,6 +212,7 @@ footer .sns{justify-content:center;margin:26px 0 30px}
   .hero .bg{background-position:84% center}
   .hero::before{background:linear-gradient(180deg,rgba(10,9,8,.55) 0%,rgba(10,9,8,.85) 55%,var(--bg) 100%)}
   section{padding:80px 0 64px}
+  .map li{font-size:14px;gap:8px} .map i{min-width:112px;font-size:12px}
   .num{font-size:44px}
   .grid{gap:12px}
   .card h3{font-size:14px} .feature h3{font-size:19px} #latest .card p{display:none}
@@ -237,9 +243,10 @@ footer .sns{justify-content:center;margin:26px 0 30px}
   <div class="wrap hero-in">
     <div class="eyebrow">JITAKU-KOBO</div>
     <h1><span class="k" style="animation-delay:.05s">自</span><span class="k" style="animation-delay:.15s">宅</span><span class="k" style="animation-delay:.25s">工</span><span class="k" style="animation-delay:.35s">房</span></h1>
-    <div class="catch"><em>FAエンジニアの、家のモノづくり</em></div>
+    <div class="catch"><span class="tg">// BUILT AT HOME</span><em>つくる、動かす、確かめる。</em></div>
     <div class="en">MECHANICAL × ELECTRICAL × CONTROL</div>
-    <p class="lead">FA業界で働く機械設計エンジニアです。家では PLC や 3D プリンタ、AI を使って、装置のシミュレーターや設計の便利アプリを作っています。ここは、作ったものと発信をまとめた拠点です。</p>
+    <p class="lead">FA業界で働く機械設計エンジニアです。自分の手で機械にさわって動かしたい。プログラムを書いて、本当に動くか確かめたい。そんな思いで、家でいろいろ作っています。</p>
+    <ul class="map"><li><i>PLC・ラダー</i><b>→</b>動く装置</li><li><i>3Dプリンタ・CNC</i><b>→</b>部品・治具</li><li><i>AI</i><b>→</b>シミュレーター・設計アプリ</li></ul>
     <div class="sns">
       <a class="btn x" href="https://x.com/zitakukobo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>X</a>
       <a class="btn note" href="https://note.com/lively_dill985" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 3h12.5A5.5 5.5 0 0 1 21 8.5V21h-4.5V9.2c0-1-.8-1.7-1.7-1.7H7.5V21H3V3z"/></svg>note</a>
