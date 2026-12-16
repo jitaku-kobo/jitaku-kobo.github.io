@@ -175,9 +175,9 @@ section{padding:110px 0 90px;position:relative}
 .skills li::before{content:"// ";color:var(--accent)}
 .photo{position:relative}
 .photo img{width:100%;display:block;border-radius:6px;border:1px solid var(--line)}
-.photo::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid rgba(245,197,24,.5);border-radius:6px;z-index:-1}
-.photo{isolation:isolate}
-.photo figcaption{font-family:var(--mono);font-size:11px;color:var(--sub);margin-top:10px;letter-spacing:.12em}
+.photo .pic{position:relative;display:block;isolation:isolate}
+.photo .pic::before{content:"";position:absolute;inset:-10px;border:1px solid rgba(245,197,24,.5);border-radius:10px;z-index:-1}
+.photo figcaption{font-family:var(--mono);font-size:11px;color:var(--sub);margin-top:22px;letter-spacing:.12em}
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:56px 0 40px;text-align:center;color:var(--sub);font-size:13px}
@@ -292,7 +292,7 @@ footer .sns{justify-content:center;margin:26px 0 30px}
       <p>仕事やモノづくりの経験を、等身大で発信していきます。</p>
       <ul class="skills"><li>機械設計</li><li>PLC / ラダー</li><li>ロボット</li><li>CNC</li><li>3D CAD</li><li>3D プリンタ</li><li>AI 活用</li></ul>
     </div>
-    <figure class="photo rv" style="margin:0"><img src="img/workshop.jpg" alt="工房のイメージ" loading="lazy"><figcaption>// WORKSHOP — IMAGE</figcaption></figure>
+    <figure class="photo rv" style="margin:0"><span class="pic"><img src="img/workshop.jpg" alt="工房のイメージ" loading="lazy"></span><figcaption>// WORKSHOP — IMAGE</figcaption></figure>
   </div>
 </div></section>
 </main>
