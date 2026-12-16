@@ -9,6 +9,18 @@
  },
  "works": [
   {
+   "id": "lathe-sim",
+   "cat": "sim",
+   "title": "CNC 旋盤 シミュレータ",
+   "catch": "スラントベッドの CNC 旋盤を、ブラウザで操作から加工まで",
+   "desc": "2 軸の CNC 旋盤を、ブラウザの中で動かせます。G71 などの複合形固定サイクル、ねじ切り、突切り、ツールセッターでの工具の測定、心押し台まで、本物に近い手順で試せます。",
+   "points": ["G70〜G76・G96 周速一定・ノーズR補正", "ツールセッター（G36/G37）と心押し台", "マクロ変数の画面とサブプログラムの中身表示"],
+   "chips": ["3D", "PC 推奨"],
+   "url": "https://jitaku-kobo.github.io/lathe-sim/",
+   "img": "img/lathe-sim.jpg",
+   "date": "2026-12-16"
+  },
+  {
    "id": "mc-sim",
    "cat": "sim",
    "featured": true,
