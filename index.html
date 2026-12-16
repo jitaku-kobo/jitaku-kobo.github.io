@@ -147,7 +147,17 @@ section{padding:110px 0 90px;position:relative}
 
 
 /* ---------- works（カテゴリ） ---------- */
-#feature .card{margin-bottom:34px}
+.reel{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel);margin-bottom:34px;position:relative}
+.reel::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--accent);z-index:3}
+.reel-media{position:relative;aspect-ratio:16/9;background:#000}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.reel-ov{position:absolute;left:0;right:0;bottom:0;padding:90px 36px 28px;background:linear-gradient(transparent,rgba(10,9,8,.55) 40%,rgba(10,9,8,.9));display:flex;flex-direction:column;gap:8px}
+.reel-ov .tag{font-size:12px}
+.reel-ov h3{margin:0;font-size:clamp(24px,3.4vw,38px);font-weight:900;line-height:1.25;letter-spacing:.04em}
+.reel-ov p{margin:0;color:#ddd5c8;font-size:14px;max-width:560px}
+.reel-go{font:inherit;align-self:flex-start;display:inline-flex;align-items:center;gap:14px;margin-top:6px;font-weight:700;font-size:14px;color:#111;background:var(--accent);border:0;padding:11px 20px;border-radius:2px;cursor:pointer;transition:.2s}
+#tabs{scroll-margin-top:90px}
+.reel-go:hover{filter:brightness(1.1);transform:translateY(-2px)}
 .feature .catch-l{font-size:15px;font-weight:700;color:var(--text);margin:0}
 .points{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
 .points li{font-size:13px;color:#d8d0c3;padding-left:18px;position:relative}
@@ -199,6 +209,7 @@ footer .sns{justify-content:center;margin:26px 0 30px}
   .grid{grid-template-columns:repeat(2,1fr)}
   .works{grid-template-columns:repeat(2,1fr)}
   .works .card.feature{flex-direction:column}
+  .reel-ov{padding:70px 24px 22px}
   .feature .body{padding:18px 18px 20px}
   .feature h3{font-size:22px}
   .about-wrap{grid-template-columns:1fr;gap:40px}
@@ -222,6 +233,10 @@ footer .sns{justify-content:center;margin:26px 0 30px}
   .works .card .d{-webkit-line-clamp:2;font-size:12px}
   .works .chips,.works .catch-s{display:none}
   .works{grid-template-columns:1fr}
+  .reel-ov{position:relative;padding:16px 18px 18px;background:var(--panel);border-bottom:0}
+  .reel-media{aspect-ratio:auto} .reel video{position:relative;aspect-ratio:16/9;height:auto}
+  .reel-ov h3{font-size:22px} .reel-ov p{font-size:13px}
+  .reel-go{align-self:stretch;justify-content:space-between;padding:12px 16px}
   .works .card:not(.feature){flex-direction:row}
   .works .card:not(.feature) .thumb{width:44%;flex:none;aspect-ratio:4/3}
   .works .card:not(.feature) .body{justify-content:center}
@@ -272,7 +287,17 @@ footer .sns{justify-content:center;margin:26px 0 30px}
 <section id="works"><div class="wrap">
   <div class="sec-head rv"><span class="num">01</span><div class="t"><small>WORKS</small><h2>作品</h2></div></div>
   <p class="desc rv">ブラウザで開くだけで動きます。インストール不要、スマホでも使えます。</p>
-  <div id="feature"></div>
+  <div class="reel rv">
+    <div class="reel-media">
+      <video id="reel" autoplay muted loop playsinline preload="auto" poster="img/sim-reel.jpg"><source src="video/sim-reel.mp4" type="video/mp4"></video>
+      <div class="reel-ov">
+        <span class="tag">// PICK UP</span>
+        <h3>ブラウザで動く、工作機械。</h3>
+        <p>工作機械やロボットを操作できるシミュレーターのほか、設計計算やニュースなど、仕事に役立つ Web アプリも作っています。</p>
+        <button class="reel-go" id="reel-go" type="button">作品を見る<b>↓</b></button>
+      </div>
+    </div>
+  </div>
   <div class="tabs rv" id="tabs" role="tablist"></div>
   <div class="grid works" id="works-grid"><p class="empty">読み込み中…</p></div>
   <div class="more-wrap"><button class="more-btn" id="more" hidden></button></div>
@@ -338,29 +363,19 @@ const watch = root => root.querySelectorAll('.rv:not(.on)').forEach(el => io.obs
 watch(document);
 
 
-// 作品（data/works.json から。カテゴリのタブと「もっと見る」）
+// 作品の動画：動きを減らす設定の人には止めて表示
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const v = document.getElementById('reel'); v.removeAttribute('autoplay'); v.pause(); }
+
+// 作品（data/works.json から。カテゴリのタブと「もっと見る」。最初はシミュレーターを表示。上の動画は紹介だけ）
 const PAGE = 6;
 fetch('data/works.json?v=' + Date.now()).then(r => r.json()).then(W => {
   const cats = W.categories, all = W.works;
-  const feat = all.find(w => w.featured);
   const isNew = w => (Date.now() - new Date(w.date)) / 864e5 < 30;
   const chips = w => (w.chips || []).length ? `<div class="chips">${w.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>` : '';
-  if (feat) {
-    const f = document.getElementById('feature');
-    f.innerHTML = `<div class="grid works"><a class="card feature rv" href="${esc(feat.url)}" target="_blank" rel="noopener">
-      <span class="badge">FEATURED</span>
-      <div class="thumb"><img src="${esc(feat.img)}" alt="${esc(feat.title)}の画面"></div>
-      <div class="body"><span class="tag">${esc(cats[feat.cat] || '')}</span><h3>${esc(feat.title)}</h3>
-      <p class="catch-l">${esc(feat.catch)}</p><p>${esc(feat.desc)}</p>
-      <ul class="points">${(feat.points || []).map(p => `<li>${esc(p)}</li>`).join('')}</ul>${chips(feat)}
-      <span class="open">OPEN →</span></div></a></div>`;
-    watch(f);
-  }
-  const list = all.filter(w => w !== feat);
   const tabs = document.getElementById('tabs'), grid = document.getElementById('works-grid'), more = document.getElementById('more');
   const used = Object.keys(cats).filter(k => all.some(w => w.cat === k));
-  let cur = 'all', open = false;
-  const pool = () => cur === 'all' ? list : all.filter(w => w.cat === cur);
+  let cur = all.some(w => w.cat === 'sim') ? 'sim' : 'all', open = false;
+  const pool = () => cur === 'all' ? all : all.filter(w => w.cat === cur);
   const render = () => {
     tabs.innerHTML = [['all', 'すべて', all.length], ...used.map(k => [k, cats[k], all.filter(w => w.cat === k).length])]
       .map(([k, l, n]) => `<button class="tab" role="tab" data-k="${k}" aria-selected="${k === cur}">${esc(l)}<small>${n}</small></button>`).join('');
@@ -377,6 +392,7 @@ fetch('data/works.json?v=' + Date.now()).then(r => r.json()).then(W => {
     watch(grid);
   };
   tabs.addEventListener('click', e => { const b = e.target.closest('.tab'); if (!b) return; cur = b.dataset.k; open = false; render(); });
+  document.getElementById('reel-go').addEventListener('click', () => { tabs.scrollIntoView({behavior: 'smooth', block: 'start'}); });
   more.addEventListener('click', () => { open = !open; render(); if (!open) document.getElementById('works').scrollIntoView(); });
   render();
 }).catch(() => { document.getElementById('works-grid').innerHTML = '<p class="empty">作品を読み込めませんでした。</p>'; });
