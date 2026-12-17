@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15T22:26:04+00:00",
+ "updated": "2026-12-17T21:47:28+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "AIが作ったCNC円筒研削盤シミュレータ｜ブラウザで研削まで動く【ドレッシング・定寸装置】",
+   "url": "https://www.youtube.com/watch?v=NbDAtZRSbTg",
+   "date": "2026-12-17T08:35:17+00:00",
+   "thumb": "https://i.ytimg.com/vi/NbDAtZRSbTg/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "AIが作ったCNC旋盤シミュレータ｜ブラウザで加工まで動く【ツールセッター・心押し台】",
+   "url": "https://www.youtube.com/watch?v=0i0fpRSH4Mo",
+   "date": "2026-12-17T08:34:30+00:00",
+   "thumb": "https://i.ytimg.com/vi/0i0fpRSH4Mo/mqdefault.jpg"
+  },
+  {
+   "src": "note",
+   "title": "AIと工作機械のシミュレーターを3機種作った話 ― マシニングセンタから旋盤、円筒研削盤へ",
+   "url": "https://note.com/lively_dill985/n/n98b66954b03e",
+   "date": "2026-12-17T06:28:11+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/351038487/rectangle_large_type_2_b1ac80d8fa1abc1c126bf558b815167d.png?width=800"
+  },
   {
    "src": "youtube",
    "title": "AIと作った加工ライン シミュレーター｜GX Works3と連動、ロボット3台＋マシニングセンタ",
@@ -63,27 +84,6 @@
    "url": "https://note.com/lively_dill985/n/n06943ffeac0d",
    "date": "2026-11-29T08:38:23+00:00",
    "thumb": "https://assets.st-note.com/production/uploads/images/342715545/rectangle_large_type_2_7d00fd4f95c42ba2e4a80cddb489a9c1.png?width=800"
-  },
-  {
-   "src": "youtube",
-   "title": "CNCシミュレータによる切削加工",
-   "url": "https://www.youtube.com/watch?v=AtB_-Takw90",
-   "date": "2026-08-31T11:34:20+00:00",
-   "thumb": "https://i.ytimg.com/vi/AtB_-Takw90/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "マシニングセンタCNC加工シミュレータ",
-   "url": "https://www.youtube.com/watch?v=OLbTpsQdfoo",
-   "date": "2026-08-30T08:40:27+00:00",
-   "thumb": "https://i.ytimg.com/vi/OLbTpsQdfoo/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "切削加工シミュレータ　ポケット加工",
-   "url": "https://www.youtube.com/watch?v=aKiR2GgXUeE",
-   "date": "2026-08-27T20:40:50+00:00",
-   "thumb": "https://i.ytimg.com/vi/aKiR2GgXUeE/mqdefault.jpg"
   }
  ]
 }
