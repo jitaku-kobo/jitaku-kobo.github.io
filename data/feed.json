@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T21:43:58+00:00",
+ "updated": "2026-12-25T01:19:14+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "ブラウザで動く5軸マシニングセンタ シミュレータ【無料公開】｜テーブルが傾いて回る",
+   "url": "https://www.youtube.com/watch?v=IuXCxhAH1BU",
+   "date": "2026-12-24T22:00:06+00:00",
+   "thumb": "https://i.ytimg.com/vi/IuXCxhAH1BU/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "ブラウザで動く工作機械シミュレータ【無料公開】｜マシニングセンタ・CNC旋盤・円筒研削盤",
@@ -77,13 +84,6 @@
    "url": "https://note.com/lively_dill985/n/n9e31038571a2",
    "date": "2026-12-02T00:24:47+00:00",
    "thumb": "https://assets.st-note.com/production/uploads/images/343571062/rectangle_large_type_2_78a8b1c36338caa43ff364d1b69fdd26.png?width=800"
-  },
-  {
-   "src": "note",
-   "title": "失敗を重ねるうちに、設計の「危ないところ」が先読みできるようになった話",
-   "url": "https://note.com/lively_dill985/n/na168c58438b5",
-   "date": "2026-12-01T08:29:50+00:00",
-   "thumb": "https://assets.st-note.com/production/uploads/images/343256454/rectangle_large_type_2_3dd076d46dae5a4e19efcb7afc2aa1ed.png?width=800"
   }
  ]
 }
