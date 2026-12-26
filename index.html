@@ -386,7 +386,8 @@ if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const v = document
 const PAGE = 6;
 fetch('data/works.json?v=' + Date.now()).then(r => r.json()).then(W => {
   const cats = W.categories, all = W.works;
-  const isNew = w => (Date.now() - new Date(w.date)) / 864e5 < 30;
+  const latest = all.map(w => w.date).sort().pop();   // NEW は一番新しい作品だけ（30日まで）
+  const isNew = w => w.date === latest && (Date.now() - new Date(w.date)) / 864e5 < 30;
   const chips = w => (w.chips || []).length ? `<div class="chips">${w.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>` : '';
   const tabs = document.getElementById('tabs'), grid = document.getElementById('works-grid'), more = document.getElementById('more');
   const used = Object.keys(cats).filter(k => all.some(w => w.cat === k));
