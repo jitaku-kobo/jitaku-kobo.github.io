@@ -1,7 +1,8 @@
 {
- "_説明": "作品の一覧。新しく公開したら works の先頭に1件足す。cat は categories のキーから選ぶ。作品欄の一番上はシミュレーター紹介の動画（video/sim-reel.mp4）で、一覧は最初シミュレーターのタブを表示する。img は img/ に置いた画面写真（16:10 くらい）。",
+ "_説明": "作品の一覧。新しく公開したら works の先頭に1件足す。cat は categories のキーから選ぶ。作品欄の一番上はシミュレーター紹介の動画（video/sim-reel.mp4）で、一覧は最初「工作機械シミュレータ」（sim）のタブを表示する。img は img/ に置いた画面写真（16:10 くらい）。",
  "categories": {
-  "sim":   "シミュレーター",
+  "sim":   "工作機械シミュレータ",
+  "robot": "ロボットシミュレータ",
   "tool":  "設計ツール",
   "app":   "情報・アプリ",
   "game":  "ゲーム・遊び",
@@ -79,6 +80,18 @@
    "url": "https://jitaku-kobo.github.io/press-brake-sim/",
    "img": "img/press-brake-sim.jpg",
    "date": "2026-12-22"
+  },
+  {
+   "id": "robot-cell-first",
+   "cat": "robot",
+   "title": "ロボットシミュレータ（初代）",
+   "catch": "6 軸ロボットに教えて、ワークを運ばせる",
+   "desc": "6 軸ロボットを、ブラウザの中で動かせます。ボタンで動かして位置を記録し、プログラムを書いて実行。コンベアやセンサと連動して、流れてくるワークを運びます。自宅工房で最初に作ったロボットシミュレータです。",
+   "points": ["ジョグと位置の教示、プログラムの編集・実行", "コンベアとセンサに連動（画面の中の簡易制御）", "処理数やサイクルタイムが分かる稼働モニター"],
+   "chips": ["3D", "PC 推奨"],
+   "url": "https://jitaku-kobo.github.io/robot-cell-first/",
+   "img": "img/robot-cell-first.jpg",
+   "date": "2026-12-26"
   },
   {
    "id": "design-calc",
