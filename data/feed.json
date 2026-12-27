@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T01:19:14+00:00",
+ "updated": "2026-12-27T00:45:06+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "ロボットシミュレータ 作成してみた",
+   "url": "https://www.youtube.com/watch?v=BTI_DQDInU0",
+   "date": "2026-12-26T06:53:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/BTI_DQDInU0/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "ブラウザで動く5軸マシニングセンタ シミュレータ【無料公開】｜テーブルが傾いて回る",
@@ -77,13 +84,6 @@
    "url": "https://note.com/lively_dill985/n/n264e39e3e278",
    "date": "2026-12-03T04:22:31+00:00",
    "thumb": "https://assets.st-note.com/production/uploads/images/343994778/rectangle_large_type_2_a11ae874833bcfd22ab7588f6781b7e9.png?width=800"
-  },
-  {
-   "src": "note",
-   "title": "PLCの勉強はパソコン1台から始められる ― 機械設計者が実機なしでラダーを動かしてみた話",
-   "url": "https://note.com/lively_dill985/n/n9e31038571a2",
-   "date": "2026-12-02T00:24:47+00:00",
-   "thumb": "https://assets.st-note.com/production/uploads/images/343571062/rectangle_large_type_2_78a8b1c36338caa43ff364d1b69fdd26.png?width=800"
   }
  ]
 }
