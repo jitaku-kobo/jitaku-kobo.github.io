@@ -53,10 +53,20 @@ def note_items():
 def youtube_items():
     if not YOUTUBE_CHANNEL_ID:
         return []
-    root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={YOUTUBE_CHANNEL_ID}"))
+    # ショートは載せない。UULF〜 は通常動画だけの一覧。取れなければ全部の一覧からショートを除く
+    base = "https://www.youtube.com/feeds/videos.xml?"
+    try:
+        xml = get(base + "playlist_id=UULF" + YOUTUBE_CHANNEL_ID[2:])
+    except Exception as ex:
+        print("通常動画の一覧が取れない", ex)
+        xml = get(base + "channel_id=" + YOUTUBE_CHANNEL_ID)
+    root = ET.fromstring(xml)
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
     out = []
     for e in root.findall("a:entry", ns):
+        link = e.find("a:link", ns)
+        if link is not None and "/shorts/" in link.get("href", ""):
+            continue
         vid = e.findtext("yt:videoId", "", ns)
         out.append({
             "src": "youtube",
