@@ -1,6 +1,6 @@
 """note（と YouTube）の新着を取ってきて data/feed.json に書く。
 GitHub Actions が毎日実行する。手元でも python scripts/fetch_feeds.py で動く。"""
-import json, re, urllib.request, xml.etree.ElementTree as ET
+import json, re, time, urllib.error, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -8,12 +8,32 @@ from pathlib import Path
 NOTE_RSS = "https://note.com/lively_dill985/rss"
 # YouTube のチャンネルID（UC で始まる）を入れると、動画の新着も載る。空なら載せない。
 YOUTUBE_CHANNEL_ID = "UCeknjYDUOHBUVGiIGR7lMFg"
-MAX_ITEMS = 12
+MAX_PER_SRC = 6  # note と YouTube それぞれの件数（片方が増えても、もう片方を押し出さない）
 UA = {"User-Agent": "Mozilla/5.0 (homepage feed fetcher)"}
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return r.read()
+def get(url, tries=4):
+    """一時的なエラー（503 など）は、間を空けて取り直す"""
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                return r.read()
+        except Exception as ex:
+            if n == tries - 1:
+                raise
+            print("retry", ex)
+            time.sleep(10 * (n + 1))
+
+def alive(item):
+    """削除・非公開になった動画は、サムネイルが 404 になる。はっきり 404 のときだけ外す"""
+    if item["src"] != "youtube":
+        return True
+    try:
+        get(item["thumb"], tries=1)
+    except urllib.error.HTTPError as ex:
+        return ex.code != 404
+    except Exception:
+        pass
+    return True
 
 def note_items():
     root = ET.fromstring(get(NOTE_RSS))
@@ -53,12 +73,13 @@ def main():
     items = []
     for fn in (note_items, youtube_items):
         try:
-            items += fn()
+            got = fn()
         except Exception as ex:  # 片方が落ちても、前回の分を残す
             print("skip", fn.__name__, ex)
-            items += [i for i in old["items"] if i["src"] == fn.__name__.split("_")[0]]
+            got = [i for i in old["items"] if i["src"] == fn.__name__.split("_")[0]]
+        got.sort(key=lambda i: i["date"], reverse=True)
+        items += [i for i in got[:MAX_PER_SRC + 4] if alive(i)][:MAX_PER_SRC]
     items.sort(key=lambda i: i["date"], reverse=True)
-    items = items[:MAX_ITEMS]
     if items == old.get("items"):
         print("変化なし"); return
     path.write_text(json.dumps({"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),

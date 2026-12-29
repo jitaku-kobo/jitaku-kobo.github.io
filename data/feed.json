@@ -1,16 +1,37 @@
 {
- "updated": "2026-12-27T00:45:06+00:00",
+ "updated": "2026-12-29T21:33:25+00:00",
  "items": [
   {
    "src": "youtube",
-   "title": "ロボットシミュレータ 作成してみた",
-   "url": "https://www.youtube.com/watch?v=BTI_DQDInU0",
-   "date": "2026-12-26T06:53:33+00:00",
-   "thumb": "https://i.ytimg.com/vi/BTI_DQDInU0/mqdefault.jpg"
+   "title": "AIが作った産業用ロボット シミュレータ【無料】",
+   "url": "https://www.youtube.com/watch?v=VNX3Z5ohB0w",
+   "date": "2026-12-29T07:20:17+00:00",
+   "thumb": "https://i.ytimg.com/vi/VNX3Z5ohB0w/mqdefault.jpg"
   },
   {
    "src": "youtube",
-   "title": "ブラウザで動く5軸マシニングセンタ シミュレータ【無料公開】｜テーブルが傾いて回る",
+   "title": "AIが作った産業用ロボット シミュレータ【無料公開】｜ティーチングからコンベア連携まで",
+   "url": "https://www.youtube.com/watch?v=d5Zz2ECFmiA",
+   "date": "2026-12-29T06:51:47+00:00",
+   "thumb": "https://i.ytimg.com/vi/d5Zz2ECFmiA/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "工作機械5台、ぜんぶブラウザで動きます【無料】 #shorts",
+   "url": "https://www.youtube.com/watch?v=eGWMuM8Ymq4",
+   "date": "2026-12-29T00:56:51+00:00",
+   "thumb": "https://i.ytimg.com/vi/eGWMuM8Ymq4/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "AIと5軸マシニングセンタのシミュレータをつくりました【無料】 #shorts",
+   "url": "https://www.youtube.com/watch?v=gkFY5CP3ASg",
+   "date": "2026-12-28T07:18:57+00:00",
+   "thumb": "https://i.ytimg.com/vi/gkFY5CP3ASg/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "AIと作った5軸マシニングセンタ シミュレータ【無料公開】｜テーブルが傾いて回る",
    "url": "https://www.youtube.com/watch?v=IuXCxhAH1BU",
    "date": "2026-12-24T22:00:06+00:00",
    "thumb": "https://i.ytimg.com/vi/IuXCxhAH1BU/mqdefault.jpg"
@@ -23,39 +44,11 @@
    "thumb": "https://i.ytimg.com/vi/ztqptmD5M0c/mqdefault.jpg"
   },
   {
-   "src": "youtube",
-   "title": "AIが作ったCNC円筒研削盤シミュレータ｜ブラウザで研削まで動く【ドレッシング・定寸装置】",
-   "url": "https://www.youtube.com/watch?v=NbDAtZRSbTg",
-   "date": "2026-12-17T08:35:17+00:00",
-   "thumb": "https://i.ytimg.com/vi/NbDAtZRSbTg/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "AIが作ったCNC旋盤シミュレータ｜ブラウザで加工まで動く【ツールセッター・心押し台】",
-   "url": "https://www.youtube.com/watch?v=0i0fpRSH4Mo",
-   "date": "2026-12-17T08:34:30+00:00",
-   "thumb": "https://i.ytimg.com/vi/0i0fpRSH4Mo/mqdefault.jpg"
-  },
-  {
    "src": "note",
    "title": "AIと工作機械のシミュレーターを3機種作った話 ― マシニングセンタから旋盤、円筒研削盤へ",
    "url": "https://note.com/lively_dill985/n/n98b66954b03e",
    "date": "2026-12-17T06:28:11+00:00",
    "thumb": "https://assets.st-note.com/production/uploads/images/351038487/rectangle_large_type_2_b1ac80d8fa1abc1c126bf558b815167d.png?width=800"
-  },
-  {
-   "src": "youtube",
-   "title": "AIと作った加工ライン シミュレーター｜GX Works3と連動、ロボット3台＋マシニングセンタ",
-   "url": "https://www.youtube.com/watch?v=SOS0avvhs_E",
-   "date": "2026-12-15T12:22:55+00:00",
-   "thumb": "https://i.ytimg.com/vi/SOS0avvhs_E/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "AIが作ったマシニングセンタ シミュレータ｜ブラウザで加工まで動く【FANUC風操作盤】",
-   "url": "https://www.youtube.com/watch?v=Gw8uj8a4pOo",
-   "date": "2026-12-14T22:04:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/Gw8uj8a4pOo/mqdefault.jpg"
   },
   {
    "src": "note",
@@ -84,6 +77,13 @@
    "url": "https://note.com/lively_dill985/n/n264e39e3e278",
    "date": "2026-12-03T04:22:31+00:00",
    "thumb": "https://assets.st-note.com/production/uploads/images/343994778/rectangle_large_type_2_a11ae874833bcfd22ab7588f6781b7e9.png?width=800"
+  },
+  {
+   "src": "note",
+   "title": "PLCの勉強はパソコン1台から始められる ― 機械設計者が実機なしでラダーを動かしてみた話",
+   "url": "https://note.com/lively_dill985/n/n9e31038571a2",
+   "date": "2026-12-02T00:24:47+00:00",
+   "thumb": "https://assets.st-note.com/production/uploads/images/343571062/rectangle_large_type_2_78a8b1c36338caa43ff364d1b69fdd26.png?width=800"
   }
  ]
 }
