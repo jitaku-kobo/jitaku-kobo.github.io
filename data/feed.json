@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T21:40:22+00:00",
+ "updated": "2026-12-30T01:52:28+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "ロボットの特異点とは？｜約1分半でわかる仕組みと対策",
+   "url": "https://www.youtube.com/watch?v=2lk75VxK-g0",
+   "date": "2026-12-29T23:00:23+00:00",
+   "thumb": "https://i.ytimg.com/vi/2lk75VxK-g0/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "AIが作った産業用ロボット シミュレータ【無料公開】｜ティーチングからコンベア連携まで",
@@ -42,13 +49,6 @@
    "url": "https://note.com/lively_dill985/n/n98b66954b03e",
    "date": "2026-12-17T06:28:11+00:00",
    "thumb": "https://assets.st-note.com/production/uploads/images/351038487/rectangle_large_type_2_b1ac80d8fa1abc1c126bf558b815167d.png?width=800"
-  },
-  {
-   "src": "youtube",
-   "title": "AIと作った加工ライン シミュレーター｜GX Works3と連動、ロボット3台＋マシニングセンタ",
-   "url": "https://www.youtube.com/watch?v=SOS0avvhs_E",
-   "date": "2026-12-15T12:22:55+00:00",
-   "thumb": "https://i.ytimg.com/vi/SOS0avvhs_E/mqdefault.jpg"
   },
   {
    "src": "note",
