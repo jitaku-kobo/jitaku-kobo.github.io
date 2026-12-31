@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T01:52:28+00:00",
+ "updated": "2026-12-31T01:42:42+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "3軸と5軸マシニングセンタの違い｜同じ部品を実際に加工して比べる",
+   "url": "https://www.youtube.com/watch?v=kNzievmkOQw",
+   "date": "2026-12-30T23:00:25+00:00",
+   "thumb": "https://i.ytimg.com/vi/kNzievmkOQw/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "ロボットの特異点とは？｜約1分半でわかる仕組みと対策",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/watch?v=NbDAtZRSbTg",
    "date": "2026-12-17T08:35:17+00:00",
    "thumb": "https://i.ytimg.com/vi/NbDAtZRSbTg/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "AIが作ったCNC旋盤シミュレータ｜ブラウザで加工まで動く【ツールセッター・心押し台】",
-   "url": "https://www.youtube.com/watch?v=0i0fpRSH4Mo",
-   "date": "2026-12-17T08:34:30+00:00",
-   "thumb": "https://i.ytimg.com/vi/0i0fpRSH4Mo/mqdefault.jpg"
   },
   {
    "src": "note",
