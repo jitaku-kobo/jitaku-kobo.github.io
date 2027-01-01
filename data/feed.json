@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T01:42:42+00:00",
+ "updated": "2027-01-01T01:54:17+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "工作機械をブラウザで動かす｜自宅工房 チャンネル紹介【30秒】",
+   "url": "https://www.youtube.com/watch?v=Sh9S3Fw5wD8",
+   "date": "2026-12-31T06:42:09+00:00",
+   "thumb": "https://i.ytimg.com/vi/Sh9S3Fw5wD8/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "3軸と5軸マシニングセンタの違い｜同じ部品を実際に加工して比べる",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/watch?v=ztqptmD5M0c",
    "date": "2026-12-18T06:33:41+00:00",
    "thumb": "https://i.ytimg.com/vi/ztqptmD5M0c/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "AIが作ったCNC円筒研削盤シミュレータ｜ブラウザで研削まで動く【ドレッシング・定寸装置】",
-   "url": "https://www.youtube.com/watch?v=NbDAtZRSbTg",
-   "date": "2026-12-17T08:35:17+00:00",
-   "thumb": "https://i.ytimg.com/vi/NbDAtZRSbTg/mqdefault.jpg"
   },
   {
    "src": "note",
