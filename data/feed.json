@@ -1,6 +1,20 @@
 {
- "updated": "2027-01-01T01:54:17+00:00",
+ "updated": "2027-01-02T01:58:31+00:00",
  "items": [
+  {
+   "src": "youtube",
+   "title": "AIと作った複合旋盤シミュレータ【無料公開中】",
+   "url": "https://www.youtube.com/watch?v=5yuA_LjPQCc",
+   "date": "2027-01-01T23:00:12+00:00",
+   "thumb": "https://i.ytimg.com/vi/5yuA_LjPQCc/mqdefault.jpg"
+  },
+  {
+   "src": "youtube",
+   "title": "【初心者向け】シミュレーターで学ぶ工作機械NCプログラム｜第1回 NCプログラムの成り立ち",
+   "url": "https://www.youtube.com/watch?v=aFFTsZACBZY",
+   "date": "2027-01-01T08:50:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/aFFTsZACBZY/mqdefault.jpg"
+  },
   {
    "src": "youtube",
    "title": "工作機械をブラウザで動かす｜自宅工房 チャンネル紹介【30秒】",
@@ -28,20 +42,6 @@
    "url": "https://www.youtube.com/watch?v=d5Zz2ECFmiA",
    "date": "2026-12-29T06:51:47+00:00",
    "thumb": "https://i.ytimg.com/vi/d5Zz2ECFmiA/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "AIと作った5軸マシニングセンタ シミュレータ【無料公開】｜テーブルが傾いて回る",
-   "url": "https://www.youtube.com/watch?v=IuXCxhAH1BU",
-   "date": "2026-12-24T22:00:06+00:00",
-   "thumb": "https://i.ytimg.com/vi/IuXCxhAH1BU/mqdefault.jpg"
-  },
-  {
-   "src": "youtube",
-   "title": "ブラウザで動く工作機械シミュレータ【無料公開】｜マシニングセンタ・CNC旋盤・円筒研削盤",
-   "url": "https://www.youtube.com/watch?v=ztqptmD5M0c",
-   "date": "2026-12-18T06:33:41+00:00",
-   "thumb": "https://i.ytimg.com/vi/ztqptmD5M0c/mqdefault.jpg"
   },
   {
    "src": "note",
